@@ -1,0 +1,18 @@
+# challenge data (about 31 GB): download it from the PHM Society instead
+# no trailing slash, so links to the data folders are ignored too
+train
+test
+raw
+*.csv
+*.parquet
+*.zip
+
+# generated files
+derived
+__pycache__/
+.ipynb_checkpoints/
+
+# environment, secrets and system files
+.venv/
+.env
+.DS_Store

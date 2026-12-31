@@ -1,0 +1,33 @@
+[project]
+name = "phm-data-challenge-2018"
+version = "0.1.0"
+description = "Fault prediction for ion mill etch tools (PHM Data Challenge 2018)"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+    "numpy (>=2.0,<3.0)",
+    "pandas (>=2.2,<3.0)",
+    "pyarrow (>=17)",
+    "scipy (>=1.13)",
+    "scikit-learn (>=1.5,<2.0)",
+    "lifelines (>=0.30,<0.31)",
+    "matplotlib (>=3.9,<4.0)",
+    "shap (>=0.54.1,<0.55.0)",
+]
+
+[tool.poetry]
+package-mode = false
+
+[tool.poetry.group.dev.dependencies]
+jupyterlab = "^4.2"
+ipykernel = "^6.29"
+
+[tool.poetry.group.test.dependencies]
+pytest = "^8.3"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
